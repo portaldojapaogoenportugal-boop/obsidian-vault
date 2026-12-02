@@ -517,12 +517,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_ブログ/ポルトガルで所得税について知っておいたらいいと思うこと.md",
+                "file": "03_税金/IVA第53条 免税点15000ユーロの判定売上.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ポルトガルで所得税について知っておいたらいいと思うこと"
+              "title": "IVA第53条 免税点15000ユーロの判定売上"
             }
           }
         ],
@@ -703,10 +703,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8d3b55fc8e1cb340",
+  "active": "5e5f1af0b5927e6d",
   "lastOpenFiles": [
-    "04_ブログ/その努力、報われる？ ― ポルトガルU-14サッカー地区選抜大会.md",
+    "03_税金/IVA第53条 免税点15000ユーロの判定売上.md",
     "04_ブログ/ポルトガルで所得税について知っておいたらいいと思うこと.md",
+    "04_ブログ/その努力、報われる？ ― ポルトガルU-14サッカー地区選抜大会.md",
     "02_日本語授業/日本語文法/ています_ル形とテイル形の考察.md",
     "02_日本語授業/日本語文法/敬語ー尊敬語の分類.md",
     "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 2 – No transporte público（公共交通の中で）.md",
@@ -739,7 +740,6 @@
     "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 1 – Na estação（駅で）.md.tmp.2544.73e075e54e6c",
     "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 1 – Na estação（駅で）.md.tmp.9348.00c493eb975f",
     "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 1 – Na estação（駅で）.md.tmp.9348.df39fc6362fc",
-    "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 1 – Na estação（駅で）.md.tmp.9348.5feabd2b5522",
-    "01_ポルトガル語テキスト/旅行編/Capítulo 2 – Chegada a Portugal（ポルトガル到着）/Lição 2 – No aeroporto（空港の中で）.md"
+    "01_ポルトガル語テキスト/旅行編/Capítulo 4 – Deslocar-se e visitar（移動と観光）/Lição 1 – Na estação（駅で）.md.tmp.9348.5feabd2b5522"
   ]
 }
