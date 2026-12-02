@@ -585,7 +585,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 298.3000183105469
   },
   "right": {
     "id": "0e042a0dd48ea0fb",
@@ -703,7 +703,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5e5f1af0b5927e6d",
+  "active": "8d3b55fc8e1cb340",
   "lastOpenFiles": [
     "04_ブログ/その努力、報われる？ ― ポルトガルU-14サッカー地区選抜大会.md",
     "04_ブログ/ポルトガルで所得税について知っておいたらいいと思うこと.md",
