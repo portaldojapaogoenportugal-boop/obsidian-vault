@@ -36,7 +36,7 @@
       "modelEnvironmentType": "sonnet",
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:24ed4338ab7290650fa84a7a204372daa456fa5c7c81be1cec83cff4999e8777",
+      "environmentHash": "runtime-input:v1:021b48f91850c75242fff7c0cdcf087d0b105e8c53f7088c0ac1e453b5cb115f",
       "outputStyle": null,
       "promptSuggestions": false,
       "discoveredOutputStyles": [
@@ -144,7 +144,6 @@
     "pi": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -157,7 +156,6 @@
     "grok": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -183,7 +181,6 @@
       "wslDistroOverridesByHost": {}
     },
     "antigravity": {
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
