@@ -209,7 +209,7 @@
     "claude": "acceptEdits",
     "opencode": "normal"
   },
-  "enableAutoScroll": true,
+  "autoScrollMode": "prompt",
   "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
   "enableWidgets": true,
