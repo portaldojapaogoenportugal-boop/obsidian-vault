@@ -729,7 +729,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 350.2999267578125
+    "width": 345.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -745,7 +745,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d943bba129296c5c",
+  "active": "2b726d1fe205ef1b",
   "lastOpenFiles": [
     "04_ブログ/ポルトガルで所得税について知っておいたらいいと思うこと.md",
     "04_ブログ/ポルトガルに行ったら所得税上絶対やっておいた方がいいこと.md",
