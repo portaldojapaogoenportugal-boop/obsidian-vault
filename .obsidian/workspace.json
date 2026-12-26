@@ -587,7 +587,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03_税金/CIRS第23条 海外所得・費用のユーロ換算.md",
+                "file": "04_ブログ/ポルトガル所得税ー海外源泉所得は別表Jで申告.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -595,7 +595,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "CIRS第23条 海外所得・費用のユーロ換算"
+              "title": "ポルトガル所得税ー海外源泉所得は別表Jで申告"
             }
           }
         ],
@@ -776,7 +776,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d943bba129296c5c",
+  "active": "8d05499d5553af39",
   "lastOpenFiles": [
     "03_税金/CIRS第23条 海外所得・費用のユーロ換算.md",
     "04_ブログ/ポルトガル所得税ー海外源泉所得は別表Jで申告.md",
